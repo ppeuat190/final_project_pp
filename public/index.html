@@ -1,0 +1,29 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>My Dashboard</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<!-- This is a simple dashboard for displaying user profile information -->
+<body>
+  <button id="theme-button">Dark Mode</button>
+  <section id="profile-card">
+    <img id="profile-image" src="default-profile.png" alt="Profile Picture">
+    <h2 id="display-name">Your Name Here</h2>
+    <p id="display-email">you@example.com</p>
+    <p id="display-color">Favorite Color</p>
+  </section>
+<!-- This form allows users to input their name, email, favorite color, and upload a profile picture. -->
+  <form id="user-form">
+    <input id="name" placeholder="Enter your name" required />
+    <input id="email" type="email" placeholder="Enter your email" required />
+    <input id="color" type="text" placeholder="What's your favorite color?" required />
+    <input id="profile-picture" type="file" accept="image/*">
+    <button type="submit">Update Profile</button>
+  </form>
+
+  <script src="dashboard_project.js"></script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+/* style.css */
+body {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 2rem auto;
+}
+/* Profile Card */
+#profile-card { 
+  position: relative; 
+} #profile-image { 
+  width: 60px; height: 60px; 
+  border-radius: 50%; 
+  object-fit: cover; 
+  position: absolute;
+   top: 15px; 
+   right: 15px; 
+}
+
+/* Hover effect for profile card*/
+#profile-image {
+  transition: 0.3s ease;
+}
+#profile-image:hover {
+  transform: scale(1.1);
+}
+
+/* Styles the form inputs and button */
+#user-form input,
+#user-form button {
+  display: block;
+  margin: 0.5rem 0;
+  width: 100%;
+  padding: 0.5rem;
+}
+
+/* Dark theme */ 
+body.dark-mode { 
+  background-color: #121212; 
+  color: white; 
+}  
+/* Dark theme for profile card */
+body.dark-mode #profile-card { 
+  background-color: #1e1e1e; 
+  color: white; 
+}
+
+/* Dark/Light theme Button */ #theme-button 
+{ 
+  padding: 10px 15px; 
+  margin-bottom: 20px; 
+  cursor: pointer; 
+}
+/* Hover effect for theme button */
+#theme-button {
+  padding: 10px 15px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+#theme-button:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* Hover effect for submit button*/
+button[type="submit"] {
+  padding: 10px 20px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+button[type="submit"]:hover {
+  transform: translateY(-4px) scale(1.05);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
